@@ -238,7 +238,7 @@
   margin: 0 auto;
 }
 
-.about__logo-image{
+.about__logo-image {
   width: 148px;
   height: 114px;
 }
@@ -293,11 +293,10 @@
   margin: 0;
 }
 
-.footer__social-list{
+.footer__social-list {
   justify-self: end;
   display: flex;
   gap: 48px;
-  list-style: none;
   list-style: none;
   margin: 0;
   padding: 0;
